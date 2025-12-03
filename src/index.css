@@ -1,0 +1,18 @@
+/* MUST BE FIRST */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
+
+/* Tailwind Directives */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Your custom CSS */
+* {
+  font-family: 'Roboto', sans-serif;
+}
+
+
+.text-outline {
+  -webkit-text-stroke: 1px white;
+  color: transparent;
+}
